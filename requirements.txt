@@ -1,0 +1,20 @@
+# REQUIREMENTS Quiiks-Gestion - Version 4.0
+# =================================================================
+# Dépendances optimisées pour Quiiks-Gestion sans système musical
+# Version allégée pour de meilleures performances
+# =================================================================
+
+# Discord.py de base (sans audio)
+discord.py==2.3.2
+
+# Dépendances web et API
+aiohttp==3.9.1
+requests==2.31.0
+python-dotenv==1.0.0
+pytz>=2023.3
+
+# Utilitaires système
+psutil==5.9.6
+Pillow==10.1.0
+
+urllib3==2.1.0
